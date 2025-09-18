@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: quirky-aarav-c5571996fa-srv
+spec:
+  selector:
+    app: quirky-aarav-c5571996fa
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
